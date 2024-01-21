@@ -1,1 +1,2 @@
-Welcome to the EasyCards wiki!
+# Welcome to the EasyCards wiki!
+- [Get started](documentation/README.md)
